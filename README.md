@@ -18,6 +18,7 @@
 
 ## Github
 1. https://github.com/Devinterview-io
+2. https://github.com/vostride/agent-qa - Natural-language web and mobile regression testing with persistent test memory and MCP and agent-skill integrations
 
 
 By Jash Shah (https://jash0803.github.io)
